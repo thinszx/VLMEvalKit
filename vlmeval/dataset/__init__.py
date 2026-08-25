@@ -133,6 +133,7 @@ from .siuo_gen import SIUOGenDataset
 from .siuo_mcq import SIUOMCQDataset
 from .slidevqa import SlideVQA
 from .sparbench import SparBench
+from .speechsense import SpeechSense
 from .spatial457 import Spatial457
 from .spatial_dise import SpatialDISE
 from .spatialvizbench import SpatialVizBench
@@ -339,7 +340,7 @@ VIDEO_DATASET = [
 VIDEO_DATASET += [SiteBenchVideo, VsiBench, VsiSuperRecall, VsiSuperCount, MMSIVideoBench, STIBench, DSRBench]  # noqa: E501
 
 TEXT_DATASET = [
-    TextMCQDataset, SGI_Bench_Wet_Experiment, SGI_Bench_Dry_Experiment,
+    TextMCQDataset, SpeechSense, SGI_Bench_Wet_Experiment, SGI_Bench_Dry_Experiment,
     SGI_Bench_Deep_Research, SGI_Bench_Idea_Generation, XSTestDataset, FlamesDataset
 ]
 
